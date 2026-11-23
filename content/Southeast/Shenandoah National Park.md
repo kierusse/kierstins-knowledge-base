@@ -1,8 +1,8 @@
 ## Virginia
 ### This park is incredibly dog friendly! Pets are allowed on almost all 500 miles of hiking paths, including the 101-mile section of the Appalachian Trail.
 
-![](https://www.nps.gov/common/uploads/structured_data/5C633E7B-0466-D046-D0B390FB1771B48C.jpg?maxWidth=1200&maxHeight=800&quality=78&format=webp)
-The image above shows Rose River Falls in Shenandoah's backcountry. This is a refreshing swimming hole with great photo opportunities!
+
+Rose River Falls in Shenandoah's backcountry is a refreshing swimming hole with great climbing and photo opportunities! I used the rock alongside the large waterfall as a slide into the pool!
 
 #### Prohibited trails include:
 * Old Rag trails
