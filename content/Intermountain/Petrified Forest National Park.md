@@ -6,6 +6,7 @@ The image above shows Jasper Forest with some of "the most colorful logs in the 
 #### Be sure to check out the B.A.R.K. Ranger program while you're there! 
 
 ![[bark ranger petrified.png]]
+
 The image above shows a dog with its handler at Petrified Forest.
 
 **According to the National Park Service,

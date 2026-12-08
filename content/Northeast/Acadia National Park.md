@@ -8,7 +8,6 @@ The image above shows two dogs walking on a boardwalk trail at Acadia National P
 
 ![[acadia bark ranger.png]]
 
-
 **According to the National Park Service, 
 
 > "Acadia National Park protects the natural beauty of the highest rocky headlands along the Atlantic coastline of the United States, an abundance of habitats, and a rich cultural heritage. At 4 million visits a year, it's one of the top 10 most-visited national parks in the United States."

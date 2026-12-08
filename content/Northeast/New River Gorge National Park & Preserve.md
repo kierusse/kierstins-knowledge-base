@@ -6,7 +6,7 @@ The image above shows the New River Gorge Bridge across the New River.
 #### Be sure to check out the B.A.R.K. Ranger program while you're there! 
 
 ![[nrg bark ranger.png]]
-
+The image above shows a Husky dog with its BARK Ranger tag.
 
 **According to the National Park Service,
 
