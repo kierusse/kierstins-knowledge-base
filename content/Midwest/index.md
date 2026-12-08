@@ -1,5 +1,6 @@
 ---
 title: Midwest
+date: 2026-12-07
 ---
 ## The Midwest region index page
 
