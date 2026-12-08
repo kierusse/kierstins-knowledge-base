@@ -4,3 +4,5 @@
 - - -
 [Pets (U.S. National Park Service)](https://www.nps.gov/subjects/pets/index.htm)
 - - -
+[Visiting With Pets](https://www.nps.gov/acad/planyourvisit/pets.htm)
+- - - 
