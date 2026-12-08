@@ -33,4 +33,4 @@ Pets are allowed in campgrounds and pet-friendly lodging is available.
 
 ![[BARK Rangers - Pets (U.S. National Park Service).pdf]]
 
-Return to [[Southeast/index|Southeast]]
+Return to [[Northeast/index|Northeast]] 
