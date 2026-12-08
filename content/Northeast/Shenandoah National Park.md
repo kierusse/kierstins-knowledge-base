@@ -30,6 +30,7 @@ Pets are allowed in campgrounds and pet-friendly lodging is available.
 **Get your pet a B.A.R.K. Ranger tag at a Visitor Center!
 
 ![[luna bark ranger shenandoah.png]]
+The image above is my dog, Luna, after earning her BARK Ranger tag!
 
 ![[BARK Rangers - Pets (U.S. National Park Service).pdf]]
 

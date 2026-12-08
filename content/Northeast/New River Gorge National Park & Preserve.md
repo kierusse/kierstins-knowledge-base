@@ -2,7 +2,6 @@
 ### This park is definitely dog friendly! Pets are allowed on ALL trails. 
 
 ![[nrg bridge.png]]
-
 The image above shows the New River Gorge Bridge across the New River.
 #### Be sure to check out the B.A.R.K. Ranger program while you're there! 
 

@@ -1,9 +1,8 @@
 ## Arizona
 ### This park is definitely dog friendly! Pets are allowed on ALL trails. There is a fenced dog park with separate sections for big dogs and small dogs next to the Visitor Center! 
 
-![[nrg bridge.png]]
-
-The image above shows the New River Gorge Bridge across the New River.
+![[bark ranger petrified.png]]
+The image above shows a dog with its handler at Petrified Forest.
 #### Be sure to check out the B.A.R.K. Ranger program while you're there! 
 
 ![[nrg bark ranger.png]]
