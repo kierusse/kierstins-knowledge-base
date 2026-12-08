@@ -4,4 +4,4 @@ The idea for this database came from a desire to have a quick reference for dog-
 
 Happy hiking!
 
-![[luna arlo grand canyon.heic]]
+![[luna arlo grand canyon.png]]
