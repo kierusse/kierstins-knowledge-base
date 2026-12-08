@@ -1,5 +1,6 @@
 ---
 title: Pet-Friendly National Parks
+date: 2026-12-07
 ---
 ## The index page
 

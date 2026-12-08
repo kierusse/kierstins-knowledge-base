@@ -1,5 +1,6 @@
 ---
 title: Northeast
+date: 2026-12-07
 ---
 ## The Northeast region index page
 

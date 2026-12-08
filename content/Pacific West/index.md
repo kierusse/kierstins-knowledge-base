@@ -1,5 +1,6 @@
 ---
 title: Pacific West
+date: 2026-12-07
 ---
 ## The Pacific West region index page
 

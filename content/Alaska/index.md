@@ -1,5 +1,6 @@
 ---
 title: Alaska
+date: 2026-12-07
 ---
 ## The Alaska region index page
 

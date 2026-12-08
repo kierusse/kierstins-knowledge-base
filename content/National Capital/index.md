@@ -1,5 +1,6 @@
 ---
 title: National Capital
+date: 2026-12-07
 ---
 ## The National Capital region index page
 

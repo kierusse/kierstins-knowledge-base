@@ -1,5 +1,6 @@
 ---
 title: Intermountain
+date: 2026-12-07
 ---
 ## The Intermountain region index page
 
