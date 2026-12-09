@@ -1,5 +1,5 @@
 ## Alaska
-### This park is definitely dog friendly. Pets are allowed on park trails AND in the backcountry!.
+### This park is definitely dog friendly! Pets are allowed on park trails AND in the backcountry!.
 
 ![[wrangell.png]]
 
