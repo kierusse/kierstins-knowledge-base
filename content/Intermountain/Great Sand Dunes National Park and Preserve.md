@@ -1,18 +1,20 @@
 ## Colorado
-### This park is definitely dog friendly! Pets are allowed on all trails and across the dunefield.
+### This park is definitely dog friendly! Pets are allowed in the Preserve and main use areas of the Park. They are not permitted in the backcountry.
 
-![[white sand.png]]
+![[great sand.png]]
 
-The image above shows a dune shaped into ripples by the wind".
+The image above shows the view at the park entrance with giant dunes and snow-capped mountains.
 #### Be sure to check out the B.A.R.K. Ranger program while you're there! 
 
-![[white sands bark.jpg]]
+![[BARK-Rules.png]]
 
-The image above shows a BARK Ranger certificate.
+The image above shows the BARK Ranger rules.
+
+Keep their paws safe in hot sand temperatures!
 
 **According to the National Park Service,
 
-> "Rising from the heart of the Tularosa basin is one of the world's great natural wonders - the glistening white sands of New Mexico. Great wave-like dunes of gypsum sand have engulfed 275 square miles of desert, creating the world's largest gypsum dunefield. White Sands National Park preserves a major portion of this unique dunefield, along with the plants and animals that live here."
+> "The tallest dunes in North America are the centerpiece in a diverse landscape of grasslands, wetlands, forests, alpine lakes, and tundra. Stay on a moonless night to experience countless stars in this International Dark Sky Park! Open 24 hours a day, 7 days a week year-round. There are no timed entries or reservations to visit."
 
 
 Return to [[Intermountain/index|Intermountain]]
