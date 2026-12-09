@@ -3,9 +3,11 @@
 
 ![[luna arlo grand canyon.png]]
 
-The image above shows my dogs looking out over the Grand Canyon!
+The image above shows my dogs looking out over the Grand Canyon from the South Rim!
 
 This park does not have an official BARK Ranger program. 
+
+I recommend trying the Caramel Apple Cider at the Canyon Adventures Bike Tours & Cafe on the South Rim. It's absolutely delicious!
 
 **According to the National Park Service,
 
