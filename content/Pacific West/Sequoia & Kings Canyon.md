@@ -1,5 +1,5 @@
 ## California
-### This park is dog friendly! Pets are allowed .
+### This park is not incredibly dog friendly. They may not walk on hiking trails or backcountry. Pets may walk on roads and in campgrounds.
 
 ![[sequoia.png]]
 
