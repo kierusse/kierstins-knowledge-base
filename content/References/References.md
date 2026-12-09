@@ -8,6 +8,8 @@
 - - - 
 [New River Gorge Pets](https://www.nps.gov/neri/planyourvisit/pets.htm)
 - - - 
+[Olympic BARK Ranger](https://www.nps.gov/olym/planyourvisit/pets.htm)
+- - - 
 [Pets (U.S. National Park Service)](https://www.nps.gov/subjects/pets/index.htm)
 - - -
 [Acadia Pets](https://www.nps.gov/acad/planyourvisit/pets.htm)
