@@ -6,6 +6,8 @@
 The image above shows "large trees and ferns inhabit the temperate forests of Olympic".
 #### Be sure to check out the B.A.R.K. Ranger program while you're there! 
 
+![[olympic bark.jpg]]
+
 Visit the Kalaloch Ranger Station with your pets for their badge.
 
 **According to the National Park Service,

@@ -1,18 +1,14 @@
 ## Washington
-### This park is somewhat dog friendly. They may walk on select trails and beaches, but may not go in the backcountry or popular spots like the Hoh Rain Forest's Hall of Mosses.
+### This park is somewhat dog friendly. They may walk on Pacific Crest Trail, recreation areas, and roads. Pets are restricted from park trails or in the backcountry.
 
-![[olympic.png]]
+![[glaciers.png]]
 
-The image above shows "large trees and ferns inhabit the temperate forests of Olympic".
 #### Be sure to check out the B.A.R.K. Ranger program while you're there! 
 
-![[olympic bark.jpg]]
-
-Visit the Kalaloch Ranger Station with your pets for their badge.
 
 **According to the National Park Service,
 
-> "With its incredible range of precipitation and elevation, diversity is the hallmark of Olympic National Park. Encompassing nearly a million acres, the park protects a vast wilderness, thousands of years of human history, and several distinctly different ecosystems, including glacier-capped mountains, old-growth temperate rain forest, and over 70 miles of wild coastline."
+> "Less than three hours from Seattle, an alpine landscape beckons. Discover communities of life adapted to moisture in the west and recurring fire in the east. Explore jagged peaks crowned by more than 300 glaciers. Listen to cascading waters in forested valleys. Witness a landscape sensitive to the Earth's changing climate. Help steward the ecological heart of the Cascades."
 
 
 Return to [[Pacific West/index|Pacific West]]
