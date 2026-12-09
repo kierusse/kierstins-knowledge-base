@@ -3,17 +3,16 @@
 
 ![[maryland heights.png]]
 
-The image above shows the New River Gorge Bridge across the New River.
+The image above shows Harpers Ferry town from Maryland Heights.
 #### Be sure to check out the B.A.R.K. Ranger program while you're there! 
 
 ![[harpers ferry bark.png]]
 
-The image above shows a Husky dog with its BARK Ranger tag.
+The image above shows a dog with its BARK Ranger bandana.
 
 **According to the National Park Service,
 
-> "A rugged, whitewater river flowing northwards through deep canyons, the New River is among the oldest rivers on the continent. The park encompasses over 70,000 acres of land along the New River, is rich in cultural and natural history, and offers and abundance of scenic and recreational opportunities."
+> "At the confluence of the Shenandoah and Potomac rivers, on the ancestral home of the Tuscarora and Shawnee people, lies Harpers Ferry. Here you can explore John Brown's Raid against slavery... Discover miles of trail in the Blue Ridge and along Civil War battlefields."
 
-Acadia is "a wild and wonderful introduction to the National Parks of Southern West Virginia".
 
 Return to [[National Capital/index|National Capital]]
