@@ -4,8 +4,13 @@ date: 2026-12-07
 ---
 ## The Pacific West region index page
 
-### What is this page?
+#### National Parks in the Pacific West  Region
 
-This is an example category index page inside the knowledge base. This page is located within the Pacific West folder, which is located within the `content/` folder.
+* [[North Cascades National Park]]
+* [[Olympic National Park]]
+* [[Sequoia & Kings Canyon]]
+* [[Yosemite National Park]]
+
+*This is a working list of parks and will be updated on a rolling basis*
 
 Return to the [[index]]
