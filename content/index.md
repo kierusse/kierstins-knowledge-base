@@ -17,9 +17,21 @@ Here you'll find a working repository of all pet-friendly national parks in the 
 
 ## Sub Categories
 * Alaska
+	* [[Denali National Park & Preserve]]
+	* [[Wrangell - St Elias]]
 * Pacific West
+	* [[North Cascades National Park]]
+	* [[Olympic National Park]]
+	* [[Sequoia & Kings Canyon]]
+	* [[Yosemite National Park]]
 * Intermountain
+	* [[Grand Canyon National Park]]
+	* [[Great Sand Dunes National Park and Preserve]]
+	* [[Petrified Forest National Park]]
+	* [[White Sands National Park]]
 * Midwest
+	* [[Cuyahoga Valley National Park]]
+	* [[Hot Springs National Park]]
 * Southeast
 	* [[Congaree National Park|Congaree National Park]]
 	* [[Great Smoky Mountains National Park|Great Smoky Mountains National Park]]
@@ -27,4 +39,8 @@ Here you'll find a working repository of all pet-friendly national parks in the 
 	* [[Shenandoah National Park|Shenandoah National Park]]
 	* [[Very Restrictive Parks|Very Restrictive Parks]]
 * National Capital
+	* [[Harpers Ferry]]
 * Northeast
+	* [[Acadia National Park]]
+	* [[New River Gorge National Park & Preserve]]
+	* [[Shenandoah National Park]]
