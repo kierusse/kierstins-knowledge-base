@@ -4,8 +4,11 @@ date: 2026-12-07
 ---
 ## The Alaska region index page
 
-### What is this page?
+#### National Parks in the Alaska Region
 
-This is an example category index page inside the knowledge base. This page is located within the Alaska folder, which is located within the `content/` folder. 
+* [[Denali National Park & Preserve]]
+* [[Wrangell - St Elias]]
+
+*This is a working list of parks and will be updated on a rolling basis*
 
 Return to the [[index]]
