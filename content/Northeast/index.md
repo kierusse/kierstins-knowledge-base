@@ -4,9 +4,13 @@ date: 2026-12-07
 ---
 ## The Northeast region index page
 
-### What is this page?
+#### National Parks in the Northeast Region
 
-This is an example category index page inside the knowledge base. This page is located within the Northeast folder, which is located within the `content/` folder.
+* [[Acadia National Park]]
+* [[New River Gorge National Park & Preserve]]
+* [[Shenandoah National Park]]
+
+*This is a working list of parks and will be updated on a rolling basis*
 
 ## Related Categories
 The Northeast region is connected to the [[Southeast/index|Southeast]] and [[National Capital/index|National Capital]] regions by the states of Maryland, Virginia, and West Virginia.
