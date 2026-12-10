@@ -4,12 +4,10 @@ date: 2026-12-07
 ---
 ## The Midwest region index page
 
-#### National Parks in the Intermountain Region
+#### National Parks in the Midwest Region
 
-* [[Grand Canyon National Park]]
-* [[Great Sand Dunes National Park and Preserve]]
-* [[Petrified Forest National Park]]
-* [[White Sands National Park]]
+* [[Cuyahoga Valley National Park]]
+* [[Hot Springs National Park]]
 
 *This is a working list of parks and will be updated on a rolling basis*
 
