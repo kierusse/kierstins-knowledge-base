@@ -9,6 +9,8 @@ Here you'll find a working repository of all pet-friendly national parks in the 
 Check out the [[About this project]] page to learn more about the inspiration for this knowledge base.
 
 ![[luna bark ranger shenandoah.png]]
+
+Above is my dog, Luna, after receiving her BARK Ranger badge at [[Shenandoah National Park]] in the Northeast region.
 ## Main Categories
 [[Alaska/index|Alaska]]
 [[Pacific West/index|Pacific West]]
