@@ -4,9 +4,11 @@ date: 2026-12-07
 ---
 ## The National Capital region index page
 
-### What is this page?
+#### National Parks in National Capital Intermountain Region
 
-This is an example category index page inside the knowledge base. This page is located within the National Capital folder, which is located within the `content/` folder. 
+* [[Harpers Ferry]]
+
+*This is a working list of parks and will be updated on a rolling basis*
 
 ## Related Categories
 The National Capital region is connected to the [[Northeast/index|Northeast]] and [[Southeast/index|Southeast]] regions by the states of Maryland, Virginia, and West Virginia.
